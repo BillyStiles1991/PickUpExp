@@ -2,7 +2,7 @@
 
 # Unity Scripts Collection and Unity inspector setup — EXP Collectables + Simple Top-Down Movement 
 
-## 1) Project overview 
+## 1) Overview 
 This project provides a basic setup for a simple (often top-down) character controller and “EXP orb” style collectables:
 - **Player moves in 2D** using Horizontal/Vertical input axes.
 - **EXP collectable orbs** wait briefly, then **home toward the player** when the player is within an attraction range.
